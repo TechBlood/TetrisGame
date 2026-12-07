@@ -1,0 +1,22 @@
+{
+  "name": "tetris-apk",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Tetris empaquetado como app Android con Capacitor",
+  "scripts": {
+    "apk": "node scripts/build-apk.mjs",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/status-bar": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0",
+    "@capacitor/assets": "^3.0.5"
+  },
+  "androidVersionCode": 3
+}
